@@ -3,5 +3,5 @@
 #include "yaml-cpp/yaml.h"
 
 int main() {
-    YAML::Node config = YAML::LoadFile("simple_bot.yaml");
+    YAML::Node config = YAML::LoadFile("simple_robot.yaml");
 }
