@@ -1,0 +1,32 @@
+name: simple_bot
+joints:
+  - name: joint1
+    type: revolute
+    limits:
+      position:
+        min: -1.5708
+        max: 3.1416
+      velocity:
+        min: -1.0
+        max: 1.0
+      acceleration:
+        min: -1.0
+        max: 1.0
+      torque:
+        min: -1.0
+        max: 1.0
+      effort:
+        min: -1.0
+        max: 1.0
+    starting_state:
+      position: -1.5708
+      velocity: 0.0
+      acceleration: 0.0
+      torque: 0.0
+      effort: 0.0
+      
+links:
+  - name: link1
+    mass: 1.0
+    length: 1.0
+    inertia: 1.0
